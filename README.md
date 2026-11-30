@@ -9,7 +9,7 @@ Open **Info → Skills** in a BB thread to see the skill name, recorded state an
 Requires BB 0.50.1 or later with plugin SDK 0.6.157 or later in the 0.6 series. Install the tagged release with:
 
 ```sh
-bb plugin install git:https://github.com/dionis-d/bb-plugin-thread-skills.git@v0.1.1
+bb plugin install git:https://github.com/dionis-d/bb-plugin-thread-skills.git@v0.1.2
 ```
 
 ## Command line

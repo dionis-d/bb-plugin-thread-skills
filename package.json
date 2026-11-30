@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-thread-skills",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "MIT",
   "author": "dionis-d",
   "repository": {
@@ -13,14 +13,14 @@
     "screenshots": ["./screenshots/thread-skills.png"]
   },
   "type": "module",
-  "description": "Show skill requests, loads and failed attempts in a BB thread.",
+  "description": "See what skills your threads are using.",
   "engines": {
     "bb": ">=0.50.1",
     "bbPluginSdk": ">=0.6.157 <0.7"
   },
   "bb": {
     "name": "Thread Skills",
-    "description": "Trace skill requests, loads and failed attempts in the Info tab or CLI. Use the event number to check the evidence in the thread log.",
+    "description": "See what skills your threads are using. Open the Info tab or CLI to see recorded skill requests, loads, and failures.",
     "branding": {
       "icon": "./icon.svg"
     },
