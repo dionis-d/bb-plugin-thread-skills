@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-thread-skills",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "author": "dionis-d",
   "repository": {
@@ -9,7 +9,8 @@
   },
   "keywords": ["bb-plugin", "skills", "thread-history"],
   "bbMarketplace": {
-    "category": "thread-content"
+    "category": "thread-content",
+    "screenshots": ["./screenshots/thread-skills.png"]
   },
   "type": "module",
   "description": "Show skill requests, loads and failed attempts in a BB thread.",
