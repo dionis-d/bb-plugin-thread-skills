@@ -19,7 +19,7 @@
   },
   "bb": {
     "name": "Thread Skills",
-    "description": "See which skills a thread requested, which loaded, and where a load failed.",
+    "description": "Trace skill requests, loads and failed attempts in the Info tab or CLI. Use the event number to check the evidence in the thread log.",
     "branding": {
       "icon": "./icon.svg"
     },

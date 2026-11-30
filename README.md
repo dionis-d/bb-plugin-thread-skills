@@ -1,6 +1,6 @@
 # Thread Skills
 
-See which skills a BB thread requested, which ones loaded, and where a read failed. Open **Info → Skills** in a thread to follow each record back to its request. The panel checks for new events every five seconds.
+Open **Info → Skills** in a BB thread to see the skill name, recorded state and event number for each request or load attempt. When a row links to a request, select the link to read the surrounding conversation. The panel scans earlier events when opened and checks for new ones every five seconds.
 
 ## Installation
 
@@ -16,7 +16,13 @@ bb plugin install git:https://github.com/dionis-d/bb-plugin-thread-skills.git@v0
 bb plugin run thread-skills [thread-id]
 ```
 
-Omit the ID inside a thread to inspect that thread. The command prints the latest 500 matching records. Each row includes an event number. Providers vary in which skill invocations and file reads they record, so the history can be incomplete.
+Omit the ID inside a thread to inspect that thread. The command prints the latest 500 matching records. To inspect the evidence behind a row, start the thread log one event earlier. For example, for event 42, run:
+
+```sh
+bb thread log <thread-id> --json --after-seq 41 --limit 1
+```
+
+Providers differ in which tool calls and file reads they record. A skill loaded privately by a provider can be absent from both views.
 
 ## Development
 
