@@ -1,0 +1,43 @@
+{
+  "name": "bb-plugin-thread-skills",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "dionis-d",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dionis-d/bb-plugin-thread-skills.git"
+  },
+  "keywords": ["bb-plugin", "skills", "thread-history"],
+  "bbMarketplace": {
+    "category": "thread-content"
+  },
+  "type": "module",
+  "description": "Show skill requests, loads and failed attempts in a BB thread.",
+  "engines": {
+    "bb": ">=0.50.1",
+    "bbPluginSdk": ">=0.6.157 <0.7"
+  },
+  "bb": {
+    "name": "Thread Skills",
+    "description": "See which skills a thread requested, which loaded, and where a load failed.",
+    "branding": {
+      "icon": "./icon.svg"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "scripts": {
+    "build": "bb plugin build",
+    "typecheck": "tsc --noEmit --skipLibCheck --allowJs --jsx react-jsx --module esnext --moduleResolution bundler --target es2022 server.ts app.tsx",
+    "test": "node --test tracker.test.mjs"
+  },
+  "dependencies": {
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.157",
+    "@types/react": "^19.3.3",
+    "react": "^19.0.0",
+    "typescript": "5.9"
+  }
+}
