@@ -70,3 +70,29 @@ test("the CLI and panel RPC page through the same evidence", async () => {
   assert.equal(report.stdout.split("\n").length,65);
   assert.match(report.stdout, /event 66 · @thread:thr_test#msg=1$/);
 });
+
+test("manual statistics share a fetch and resume from the last complete scan", async () => {
+  const {cachedActivity, fetchActivity} = await import("./statistics.ts");
+  const id = "test-statistics";
+  const calls = [];
+  const page = async ({after, requestSeq}) => {
+    calls.push([after, requestSeq]);
+    return {cursor: after + 1, requestSeq: 10, more: after === 0,
+      rows: [{seq: after + 1, requestSeq: 10, name: "example", state: "loaded"}]};
+  };
+  assert.equal(cachedActivity(id), undefined);
+  const pending = fetchActivity(id, page);
+  assert.equal(fetchActivity(id, page), pending);
+  const initial = await pending;
+  assert.equal(initial.totals.loaded, 2);
+  assert.deepEqual(calls, [[0, 0], [1, 10]]);
+  await assert.rejects(fetchActivity(id, async input => {
+    if (input.after === 3) throw new Error("interrupted");
+    return {...await page(input), more: true};
+  }));
+  assert.equal(cachedActivity(id), initial);
+  const latest = await fetchActivity(id, page);
+  assert.deepEqual(calls.slice(-2), [[2, 10], [2, 10]]);
+  assert.equal(latest.totals.loaded, 3);
+  assert.equal(cachedActivity("another-thread"), undefined);
+});

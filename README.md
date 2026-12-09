@@ -1,6 +1,6 @@
 # Thread Skills
 
-Open **Info → Skills** in a BB thread to see the skill name, recorded state and event number for each request or load attempt. When a row links to a request, select the link to read the surrounding conversation. The panel scans earlier events when opened and checks for new ones every five seconds.
+Open **Info → Skills** in a BB thread to see the skill name, recorded state and event number for each request or load attempt. When a row links to a request, select the link to read the surrounding conversation. Select **Fetch statistics** under **Skill statistics** in the left sidebar or in the Info panel. Refresh reads newer events on demand. Totals cover the thread history, and the Info panel displays the latest 500 matching records.
 
 ![The Skills section of a BB thread’s Info tab lists requested and loaded skills with event numbers. Private thread details are redacted.](screenshots/thread-skills.png)
 
@@ -9,7 +9,7 @@ Open **Info → Skills** in a BB thread to see the skill name, recorded state an
 Requires BB 0.50.1 or later with plugin SDK 0.6.157 or later in the 0.6 series. Install the tagged release with:
 
 ```sh
-bb plugin install git:https://github.com/dionis-d/bb-plugin-thread-skills.git@v0.1.2
+bb plugin install git:https://github.com/dionis-d/bb-plugin-thread-skills.git@v0.2.0
 ```
 
 ## Command line

@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-thread-skills",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "license": "MIT",
   "author": "dionis-d",
   "repository": {
@@ -20,7 +20,7 @@
   },
   "bb": {
     "name": "Thread Skills",
-    "description": "See what skills your threads are using. Open the Info tab or CLI to see recorded skill requests, loads, and failures.",
+    "description": "See what skills your threads are using. Fetch request, load, and failure counts from the sidebar, or inspect events in the Info tab or CLI.",
     "branding": {
       "icon": "./icon.svg"
     },
