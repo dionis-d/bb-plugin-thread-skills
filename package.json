@@ -36,7 +36,7 @@
     "zod": "^4.0.0"
   },
   "devDependencies": {
-    "@get-bb/plugin-sdk": "0.6.157",
+    "@get-bb/plugin-sdk": "0.6.231",
     "@types/react": "^19.3.3",
     "react": "^19.0.0",
     "typescript": "5.9"
