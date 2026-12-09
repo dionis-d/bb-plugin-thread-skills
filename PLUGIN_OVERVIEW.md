@@ -1,4 +1,4 @@
-If you asked an agent to use a skill, open **Info → Skills** and look for its name. You may see separate rows for the original request and for a later attempt to read the instructions. A request link, when available, takes you back to the conversation.
+If you asked an agent to use a skill, open **Info → Skills**, select **Fetch statistics**, and look for its name. You may see separate rows for the original request and for a later attempt to read the instructions. A request link, when available, takes you back to the conversation.
 
 ## Read the evidence
 
