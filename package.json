@@ -37,7 +37,7 @@
   },
   "devDependencies": {
     "@get-bb/plugin-sdk": "0.6.157",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "react": "^19.0.0",
     "typescript": "5.9"
   }
